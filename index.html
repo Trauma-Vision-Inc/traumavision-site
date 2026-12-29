@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>TraumaVision Ai — True-Scale Trauma Vision™</title>
-<meta name="claude:search" content="Marketing website for TraumaVision Ai, an AI that finds and measures trauma wounds in millimetres. Visitors read how it works, see sample labeled wound images and a scorecard, compare three products, and request access through forms. Dark navy and teal product landing page.">
+<meta name="claude:search" content="Marketing website for TraumaVision Ai, an AI that finds and measures trauma wounds in millimeters. Visitors read how it works, see sample labeled wound images and a scorecard, compare three products, and request access through forms. Dark navy and teal product landing page.">
 <meta name="description" content="TraumaVision Ai: the first AI to see and measure trauma wounds in true scale. Calibrated synthetic trauma data, a baseline model, and TraumaVision Studio.">
 <style>
   :root{--navy:#0B1622;--navy2:#111F2E;--panel:#152536;--teal:#22D3C5;--red:#E63946;--ink:#E8EEF3;--muted:#9FB0BF;--line:#24384C;--gold:#F2B33D}
@@ -93,6 +93,21 @@
   /* scale */
   .scale{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
   @media(max-width:920px){.scale{grid-template-columns:1fr}}
+  /* portals */
+  .portals{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+  @media(max-width:920px){.portals{grid-template-columns:1fr}}
+  .portal{border-radius:16px;padding:28px;border:1px solid var(--line)}
+  .portal.combat{background:linear-gradient(135deg,#2a1a1c 0%,#1a1416 60%,#3a1618 100%);border-color:#5a2a2e}
+  .portal.civ{background:linear-gradient(135deg,#0f2a36 0%,#123040 60%,#0f3a3c 100%);border-color:#1f5560}
+  .portal h3{font-size:28px;margin:10px 0 8px}
+  .portal p{color:#C7D3DD;margin:0 0 14px}
+  .pill{display:inline-block;font-size:12px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;padding:5px 10px;border-radius:6px}
+  .pill.red{border:1px solid var(--red);color:#ff7b84}.pill.teal{border:1px solid var(--teal);color:var(--teal)}
+  .chipsrow{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+  .chipsrow span{font-size:13px;padding:5px 10px;border:1px solid var(--line);border-radius:8px;color:#C7D3DD;background:rgba(0,0,0,.18)}
+  .btn.redbtn{background:var(--red);border-color:var(--red);color:#fff}
+  .pk h3{font-size:18px}.pk .for{color:var(--muted);font-size:13.5px;margin:6px 0 12px}
+  .pk .badge{display:inline-block;font-size:11.5px;font-weight:800;letter-spacing:.8px;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
   /* about + footer */
   .about{display:grid;grid-template-columns:1.2fr 1fr;gap:34px;align-items:start}
   @media(max-width:920px){.about{grid-template-columns:1fr}}
@@ -111,14 +126,16 @@
   <div class="wrap nav">
     <a class="brand" href="#top"><span class="mark"><i></i></span>TraumaVision <b>Ai</b></a>
     <nav><ul>
+      <li><a href="#combat">Combat</a></li>
+      <li><a href="#civilian">Civilian</a></li>
       <li><a href="#how">How it works</a></li>
       <li><a href="#proof">Proof</a></li>
       <li><a href="#products">Products</a></li>
       <li><a href="#studio">Studio</a></li>
-      <li><a href="#access">Access</a></li>
+      <li><a href="#packages">Packages</a></li>
       <li><a href="#scale">Help us scale</a></li>
     </ul></nav>
-    <button class="btn sm" data-open="request">Request access</button>
+    <button class="btn sm" data-open="request" data-pkg="90-day Founding Partner Evaluation">Start an evaluation</button>
   </div>
 </header>
 
@@ -128,12 +145,12 @@
     <div>
       <div class="eyebrow">True-Scale Trauma Vision™</div>
       <h1>The first AI to <span>see and measure</span> trauma wounds in true scale.</h1>
-      <p class="lead">TraumaVision Ai finds trauma wounds, measures them in millimetres and suggests a triage call. It is trained on WoundAtlas, a calibrated trauma image library where every wound has a true physical size.</p>
+      <p class="lead">TraumaVision Ai finds trauma wounds, measures them in millimeters and suggests a triage call. It is trained on WoundAtlas, a calibrated trauma image library where every wound has a true physical size.</p>
       <div class="beats"><div>See it.</div><div>Measure it.</div><div>Triage it.</div></div>
       <div class="eyebrow" style="margin:16px 0 4px">Patent pending</div>
       <div class="cta">
-        <button class="btn" data-open="request">Request access</button>
-        <a class="btn ghost" href="#scale">Help us scale</a>
+        <button class="btn" data-open="request" data-pkg="90-day Founding Partner Evaluation">Start a 90-day evaluation</button>
+        <a class="btn ghost" href="#studio">Order Studio images</a>
       </div>
     </div>
     <div>
@@ -143,6 +160,61 @@
   </div>
 </div>
 
+<!-- PORTALS -->
+<section id="portals" style="border-top:none;padding-top:30px">
+  <div class="wrap">
+    <div class="eyebrow">Choose your portal</div>
+    <div class="portals" style="margin-top:14px">
+      <div class="portal combat">
+        <span class="pill red">Combat trauma</span>
+        <h3>Combat Trauma Portal</h3>
+        <p>Gunshot, fragmentation and blast wounds with massive bleeding, graded for TCCC and MARCH. Built for defense programs, primes, robot and drone triage, and DARPA-style teams.</p>
+        <div class="chipsrow"><span>Gunshot · frag · blast</span><span>Massive hemorrhage</span><span>T1–T3 + MARCH</span><span>Night and clothed (coming)</span></div>
+        <a class="btn redbtn" href="#combat">Enter Combat Portal →</a>
+      </div>
+      <div class="portal civ">
+        <span class="pill teal">Civilian trauma</span>
+        <h3>Civilian Trauma Portal</h3>
+        <p>Everyday emergencies on the street and in the ER: cuts, stabs, burns and bruises. For EMS, emergency medicine, hospitals, trainers and researchers.</p>
+        <div class="chipsrow"><span>Lacerations · stabs</span><span>Burns · bruises</span><span>Decoys: tattoo, mud, ink</span><span>EMS triage tags</span></div>
+        <a class="btn" href="#civilian">Enter Civilian Portal →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMBAT -->
+<section id="combat">
+  <div class="wrap">
+    <div class="eyebrow" style="color:#ff7b84">Combat Trauma Portal</div>
+    <h2>Massive hemorrhage first. Measured in millimeters.</h2>
+    <p class="sub">Synthetic combat wounds painted on real human skin, each with its true size, bleeding level, a suggested triage category and the MARCH step. Built around Tactical Combat Casualty Care.</p>
+    <div class="gallery">
+      <figure class="wide"><img src="card_gsw_exit_neck.jpg" alt="Synthetic gunshot exit wound with massive bleeding on the neck of a real person, measured 31 by 20 mm, T1 Immediate"><figcaption>Gunshot exit, neck · 31 × 20 mm · massive bleeding · T1 Immediate · MARCH: M</figcaption></figure>
+      <figure><img src="card_gsw_entry_arm.jpg" alt="Synthetic gunshot entry wound with active bleeding on a real upper arm"><figcaption>Gunshot entry, upper arm · 14 mm · active bleeding · T1 Immediate · MARCH: M</figcaption></figure>
+      <figure><img src="card_frag_arm.jpg" alt="Synthetic fragmentation peppering on a real upper arm"><figcaption>Fragmentation peppering, upper arm · 9 fragments over 48 × 13 mm · T2 Delayed</figcaption></figure>
+    </div>
+    <p class="note" style="margin-top:18px">Next drop: combat-heavy sets with camo cut-aways, blood soaking through uniforms, blast clusters and night lighting.</p>
+    <div style="margin-top:20px" class="cta"><button class="btn redbtn" data-open="request" data-pkg="90-day Founding Partner Evaluation">Start a combat evaluation</button><a class="btn ghost" href="#packages">See packages</a></div>
+  </div>
+</section>
+
+<!-- CIVILIAN -->
+<section id="civilian">
+  <div class="wrap">
+    <div class="eyebrow">Civilian Trauma Portal</div>
+    <h2>Street and ER wounds, every one measured.</h2>
+    <p class="sub">Cuts, stabs, burns and bruises on real human skin, with decoys that teach the AI what is not a wound.</p>
+    <div class="gallery">
+      <figure><img src="card_stab_arm.jpg" alt="Synthetic stab wound with oozing blood on a real upper arm"><figcaption>Stab wound, upper arm · 20 × 4 mm · ooze · T2 Delayed</figcaption></figure>
+      <figure><img src="card_laceration_forearm.jpg" alt="Synthetic laceration on a real forearm, 55 by 6 mm"><figcaption>Laceration, forearm · 55 × 6 mm · T3 Minimal</figcaption></figure>
+      <figure><img src="card_burn_tattoo_forearm.jpg" alt="Synthetic full-thickness burn next to an ink tattoo decoy on a real forearm"><figcaption>Full-thickness burn, forearm · 50 × 39 mm, beside a tattoo decoy labeled "not a wound"</figcaption></figure>
+      <figure><img src="card_contusion_forearm.jpg" alt="Synthetic contusion on a real forearm"><figcaption>Contusion, forearm · 38 × 21 mm · T3 Minimal</figcaption></figure>
+    </div>
+    <div style="margin-top:20px" class="cta"><button class="btn" data-open="request" data-pkg="Studio Order">Order civilian images</button><a class="btn ghost" href="#packages">See packages</a></div>
+  </div>
+</section>
+
 <!-- HOW -->
 <section id="how">
   <div class="wrap">
@@ -151,7 +223,7 @@
     <p class="sub">Most wound photos have no scale, so an AI can say "wound" but not "how big." TraumaVision puts a known scale into every image from the start.</p>
     <div class="cards">
       <div class="card"><span class="tag t-live">1 · Capture</span><h3>Calibrated base plates</h3><p>Synthetic Skin and real skin photos taken at a fixed 10-inch standoff, with the WA-CAL calibration card in every frame.</p></div>
-      <div class="card"><span class="tag t-live">2 · Measure</span><h3>Invisible LiDAR</h3><p>The card's markers give each image its own measured scale in pixels per millimetre, and a millimetre grid stored as data, never burned into the image.</p></div>
+      <div class="card"><span class="tag t-live">2 · Measure</span><h3>Invisible LiDAR</h3><p>The card's markers give each image its own measured scale in pixels per millimeter, and a millimeter grid stored as data, never burned into the image.</p></div>
       <div class="card"><span class="tag t-live">3 · Label</span><h3>Exact labels, true size</h3><p>Wounds are painted at real physical size, with bleeding, decoys and clothing. Every label carries type, size and area in mm, bleeding level and a triage suggestion.</p></div>
     </div>
   </div>
@@ -172,10 +244,6 @@
     <p class="note">Results on synthetic wounds painted on Synthetic Skin, from a small held-out test set. They show the pipeline works; they are not a measure of accuracy on real injuries. For research and development use only, not for clinical use.</p>
 
     <div class="gallery" style="margin-top:30px">
-      <figure><img src="card_stab_arm.jpg" alt="Stab wound with oozing blood on a real human upper arm, 20 by 4 mm"><figcaption>Stab wound, upper arm · 20 × 4 mm · ooze · suggested T2 Delayed</figcaption></figure>
-      <figure><img src="card_frag_arm.jpg" alt="Fragmentation peppering on a real human upper arm, 48 mm field"><figcaption>Fragmentation peppering, upper arm · 9 fragments over 48 × 13 mm · suggested T2</figcaption></figure>
-      <figure><img src="card_laceration_forearm.jpg" alt="Laceration on a real human forearm, 55 by 6 mm"><figcaption>Laceration, forearm · 55 × 6 mm</figcaption></figure>
-      <figure><img src="card_burn_tattoo_forearm.jpg" alt="Full-thickness burn on a real human forearm next to an ink tattoo decoy labeled not a wound"><figcaption>Full-thickness burn, forearm · 50 × 39 mm, beside a tattoo decoy labeled "not a wound"</figcaption></figure>
       <figure class="wide"><img src="wound_library_realskin.jpg" alt="Six synthetic wounds on real human skin, each zoomed with the 10 mm grid"><figcaption>WoundAtlas on real human skin: gunshot, fragmentation, laceration, stab, burn and contusion, each with its true size in mm. The library covers 10 wound types plus decoys.</figcaption></figure>
     </div>
   </div>
@@ -185,8 +253,8 @@
 <section id="products">
   <div class="wrap">
     <div class="eyebrow">The TraumaVision suite</div>
-    <h2>From a ready-made AI to the data to build your own.</h2>
-    <p class="sub">Three products, one calibrated foundation.</p>
+    <h2>A ready-made trauma AI, and training data made to order.</h2>
+    <p class="sub">Two products you can buy, one calibrated library behind them.</p>
     <div class="cards">
       <div class="card">
         <span class="tag t-live">Available</span>
@@ -195,10 +263,10 @@
         <ul><li>10 wound types + blood</li><li>mm sizing with a scale reference</li><li>Runs on an edge device, no cloud needed</li><li>Scorecard included</li></ul>
       </div>
       <div class="card">
-        <span class="tag t-live">Available · v1 · Synthetic Skin + Human Skin</span>
+        <span class="tag t-live">The engine behind it</span>
         <h3>WoundAtlas</h3>
-        <p>The building blocks to train your own trauma AI: labeled images, each with its own measured scale.</p>
-        <ul><li>YOLO and JSON labels</li><li>Size and area in mm, bleeding level, triage suggestion</li><li>Decoys and clean-skin negatives</li><li>Weekly updates</li></ul>
+        <p>Our calibrated trauma image library on real human skin and synthetic skin. It trains TraumaVision Ai and powers every Studio order.</p>
+        <ul><li>Every image measured in mm from a calibration card</li><li>Size, area, bleeding level, triage and MARCH labels</li><li>Decoys and clean-skin negatives</li><li>Grows with every new skin donor</li></ul>
       </div>
       <div class="card">
         <span class="tag t-early">Early access</span>
@@ -262,19 +330,20 @@
   </div>
 </section>
 
-<!-- ACCESS -->
-<section id="access">
-  <div class="wrap">
-    <div class="eyebrow">Get access</div>
-    <h2>Built for teams building trauma AI.</h2>
-    <p class="sub">Robot and drone triage teams, defense and medical research programs, universities, EMS and medic training centers.</p>
-    <div class="tiers">
-      <div class="card tier"><h3>Free sample</h3><div class="price">Free</div><p>A small labeled set to check the format and labels.</p></div>
-      <div class="card tier"><h3>Academic</h3><div class="price">Contact us</div><p>For universities and student research teams.</p></div>
-      <div class="card tier"><h3>90-day evaluation</h3><div class="price">Contact us</div><p>The full v1 library, the baseline model and its scorecard. Credited toward a license.</p></div>
-      <div class="card tier"><h3>Development license</h3><div class="price">Contact us</div><p>Yearly, for one named program, with all updates during the term.</p></div>
+<!-- PACKAGES -->
+<section id="packages">
+  <div class="wrap" id="access">
+    <div class="eyebrow">Packages</div>
+    <h2>Pick a package. We will email you back.</h2>
+    <p class="sub">Tell us which package fits and what you are building. We will email you a quote and next steps. NDA available on request.</p>
+    <div class="cards">
+      <div class="card pk"><h3>Studio Starter</h3><p>100 custom images to your spec, with full labels and meta cards.</p><div class="for">For: Small teams, trainers, students</div><button class="btn sm" data-open="request" data-pkg="Studio Starter">Request this package</button></div>
+      <div class="card pk"><h3>Studio Order</h3><p>500 custom images: wound, body spot, bleeding and lighting of your choice.</p><div class="for">For: Robot and drone triage teams, sim centers</div><button class="btn sm" data-open="request" data-pkg="Studio Order">Request this package</button></div>
+      <div class="card pk"><h3>Studio Bulk</h3><p>2,000+ images with priority turnaround.</p><div class="for">For: Defense primes, DARPA-style teams</div><button class="btn sm" data-open="request" data-pkg="Studio Bulk">Request this package</button></div>
+      <div class="card pk"><div class="badge">First 5 partners only</div><h3>90-day Founding Partner Evaluation</h3><p>TraumaVision Ai v1, its scorecard, one 500-image Studio order and a monthly call. Credited toward a license.</p><div class="for">For: Programs ready to test</div><button class="btn sm" data-open="request" data-pkg="90-day Founding Partner Evaluation">Request this package</button></div>
+      <div class="card pk"><h3>TraumaVision Ai License</h3><p>The model for one named program, with every update for 12 months and a scorecard for each version.</p><div class="for">For: Defense programs and companies</div><button class="btn sm" data-open="request" data-pkg="TraumaVision Ai License">Request this package</button></div>
+      <div class="card pk"><h3>Academic License</h3><p>The model for non-commercial university research.</p><div class="for">For: Universities and student teams</div><button class="btn sm" data-open="request" data-pkg="Academic License">Request this package</button></div>
     </div>
-    <div style="margin-top:26px"><button class="btn" data-open="request">Request access</button></div>
   </div>
 </section>
 
@@ -330,10 +399,12 @@
     <div id="reqFields">
       <label>Interested in</label>
       <div class="chips">
-        <label><input type="checkbox" name="interest" value="Free sample"> Free sample</label>
-        <label><input type="checkbox" name="interest" value="90-day evaluation"> 90-day evaluation</label>
-        <label><input type="checkbox" name="interest" value="Development license"> Development license</label>
-        <label><input type="checkbox" name="interest" value="TraumaVision Studio"> Studio</label>
+        <label><input type="checkbox" name="interest" value="Studio Starter"> Studio Starter</label>
+        <label><input type="checkbox" name="interest" value="Studio Order"> Studio Order</label>
+        <label><input type="checkbox" name="interest" value="Studio Bulk"> Studio Bulk</label>
+        <label><input type="checkbox" name="interest" value="90-day Founding Partner Evaluation"> 90-day Founding Partner Evaluation</label>
+        <label><input type="checkbox" name="interest" value="TraumaVision Ai License"> TraumaVision Ai License</label>
+        <label><input type="checkbox" name="interest" value="Academic License"> Academic License</label>
       </div>
     </div>
     <label id="msgLabel">Message</label><textarea name="message"></textarea>
@@ -346,7 +417,7 @@
   // Form delivery: set FORM_ENDPOINT to a Formspree (or similar) URL to receive submissions directly.
   // Until then, forms open a pre-filled email to the address below.
   const FORM_ENDPOINT = "";
-  const TO = "charlie@claymedicalrobotics.com";
+  const TO = "info@traumavisionai.com";
 
   function collect(form){
     const fd = new FormData(form), out = {};
@@ -381,6 +452,7 @@
     document.getElementById("reqFields").style.display = m[2] ? "block" : "none";
     document.getElementById("msgLabel").textContent = m[3];
     dForm.querySelector(".ok").style.display = "none";
+    dForm.querySelectorAll('input[name="interest"]').forEach(c => c.checked = (c.value === b.dataset.pkg));
     dlg.style.display = "flex";
   }));
   dlg.querySelector(".x").addEventListener("click", () => dlg.style.display = "none");
